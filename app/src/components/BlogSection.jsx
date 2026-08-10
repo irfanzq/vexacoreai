@@ -3,21 +3,21 @@ import { ShapeDecorationsBlog } from './ShapeDecorations'
 const posts = [
   {
     image: '/images/blog-image/blog-image10.jpg',
-    author: 'Sarah Taylor',
+    author: 'Irfan Zulfiqar',
     date: 'June 24, 2025',
     title: 'How AI Agents Are Transforming Business Operations',
     excerpt: 'Practical ways VexaCore helps teams automate repetitive work and focus on what matters most.',
   },
   {
     image: '/images/blog-image/blog-image11.jpg',
-    author: 'James Anderson',
+    author: 'Irfan Zulfiqar',
     date: 'June 26, 2025',
     title: 'AWS Onboarding: What Growing Businesses Need to Know',
     excerpt: 'A plain-language guide to getting your applications on AWS securely and efficiently.',
   },
   {
     image: '/images/blog-image/blog-image12.jpg',
-    author: 'Steven Smith',
+    author: 'Irfan Zulfiqar',
     date: 'June 25, 2025',
     title: 'Building Products, Not One-Off Projects',
     excerpt: 'Why VexaCore Technologies ships software as products — with clarity, support, and iteration.',

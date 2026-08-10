@@ -26,7 +26,7 @@ export default function Footer() {
                   <span>Do You Have a Question?</span>
                   <a href="mailto:mailz4irfi@gmail.com">mailz4irfi@gmail.com</a>
                 </li>
-                <li>
+                {/* <li>
                   <i className="flaticon-social-media"></i>
                   <span>Socials Network</span>
                   <ul className="social">
@@ -36,7 +36,7 @@ export default function Footer() {
                     <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin"></i></a></li>
                     <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-youtube"></i></a></li>
                   </ul>
-                </li>
+                </li> */}
               </ul>
             </div>
           </div>
@@ -48,14 +48,13 @@ export default function Footer() {
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                {/* <li><a href="#pricing">Pricing</a></li> */}
                 <li><a href="#blog">Blog</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="https://vexacore.ai" target="_blank" rel="noopener noreferrer">VexaCore.ai</a></li>
               </ul>
             </div>
           </div>
-          <div className="col-lg-4 col-md-6 col-sm-6">
+          {/* <div className="col-lg-4 col-md-6 col-sm-6">
             <div className="single-footer-widget pl-5">
               <h3>Instagram</h3>
               <ul className="footer-instagram-post">
@@ -68,7 +67,7 @@ export default function Footer() {
                 ))}
               </ul>
             </div>
-          </div>
+          </div> */}
         </div>
         <div className="copyright-area">
           <div className="row align-items-center">

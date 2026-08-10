@@ -13,8 +13,8 @@ export default function Navbar({ onSidebarOpen }) {
         <div className="container">
           <nav className="navbar navbar-expand-md navbar-light">
             <a className="navbar-brand" href="#home">
-              <img alt="VexaCore Technologies" className="black-logo" width="124" height="38" src="/images/logo.png" />
-              <img alt="VexaCore Technologies" className="white-logo" width="124" height="38" src="/images/logo-white.png" />
+              <img alt="VexaCore Technologies" className="black-logo" width="124" height="38" src="/images/logo.svg" />
+              <img alt="VexaCore Technologies" className="white-logo" width="124" height="38" src="/images/logo-white.svg" />
             </a>
             <button
               className={`navbar-toggler navbar-toggler-right ${menuOpen ? '' : 'collapsed'}`}
@@ -42,9 +42,9 @@ export default function Navbar({ onSidebarOpen }) {
                 <li className="nav-item">
                   <a className="nav-link" href="#projects">Projects</a>
                 </li>
-                <li className="nav-item">
+                {/* <li className="nav-item">
                   <a className="nav-link" href="#pricing">Pricing</a>
-                </li>
+                </li> */}
                 <li className="nav-item">
                   <a className="nav-link" href="#blog">Blog</a>
                 </li>
@@ -54,7 +54,7 @@ export default function Navbar({ onSidebarOpen }) {
               </ul>
             </div>
             <div className="others-options">
-              <div className="option-item">
+              {/* <div className="option-item">
                 <i
                   className="search-btn flaticon-search"
                   style={{ display: searchOpen ? 'none' : 'block' }}
@@ -81,7 +81,7 @@ export default function Navbar({ onSidebarOpen }) {
                     </form>
                   </div>
                 </div>
-              </div>
+              </div> */}
               <div className="burger-menu" onClick={onSidebarOpen} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && onSidebarOpen()}>
                 <span></span>
                 <span></span>

@@ -2,7 +2,7 @@ const facts = [
   { value: '50', suffix: '+', label: 'Projects Completed', letter: 'P' },
   { value: '100', suffix: '%', label: 'Client Satisfaction', letter: 'C' },
   { value: '5', suffix: '', label: 'Product Lines', letter: 'A' },
-  { value: '24', suffix: '+', label: 'Expert Members', letter: 'E' },
+  { value: '10', suffix: '+', label: 'Expert Members', letter: 'E' },
 ]
 
 export default function FunFacts() {

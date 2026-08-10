@@ -35,11 +35,11 @@ function HeroSlide({ slide }) {
                   <p>{slide.text}</p>
                   <div className="banner-btn">
                     <a className="default-btn mr-4" href="#contact">Get Started <span></span></a>
-                    <a className="default-btn-two" href="https://vexacore.ai" target="_blank" rel="noopener noreferrer">Visit VexaCore.ai <span></span></a>
+                    {/* <a className="default-btn-two" href="https://vexacore.ai" target="_blank" rel="noopener noreferrer">Visit VexaCore.ai <span></span></a> */}
                   </div>
                 </div>
               </div>
-              <div className="col-lg-5">
+              {/* <div className="col-lg-5">
                 <div className="ml-video">
                   <div className="solution-video">
                     <div className="video-btn">
@@ -47,7 +47,7 @@ function HeroSlide({ slide }) {
                     </div>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

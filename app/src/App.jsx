@@ -32,11 +32,11 @@ export default function App() {
       <ProjectsSection />
       <FunFacts />
       <Testimonials />
-      <Pricing />
+      {/* <Pricing /> */}
       <TeamSection />
       <FAQ />
-      <Partners />
-      <FreeTrial />
+      {/* <Partners />
+      <FreeTrial /> */}
       <BlogSection />
       <Footer />
     </>

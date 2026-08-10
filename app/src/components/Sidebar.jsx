@@ -23,7 +23,7 @@ export default function Sidebar({ open, onClose }) {
             </p>
           </div>
         </div>
-        <div className="sidebar-instagram-feed">
+        {/* <div className="sidebar-instagram-feed">
           <h2>Instagram</h2>
           <ul>
             {instagramImages.map((src) => (
@@ -34,7 +34,7 @@ export default function Sidebar({ open, onClose }) {
               </li>
             ))}
           </ul>
-        </div>
+        </div> */}
         <div className="sidebar-contact-area">
           <div className="contact-info">
             <div className="contact-info-content">
@@ -45,13 +45,13 @@ export default function Sidebar({ open, onClose }) {
                   <a href="mailto:mailz4irfi@gmail.com">mailz4irfi@gmail.com</a>
                 </span>
               </h2>
-              <ul className="social">
+              {/* <ul className="social">
                 <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-twitter"></i></a></li>
                 <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-youtube"></i></a></li>
                 <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f"></i></a></li>
                 <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in"></i></a></li>
                 <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram"></i></a></li>
-              </ul>
+              </ul> */}
             </div>
           </div>
         </div>

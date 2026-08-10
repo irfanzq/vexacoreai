@@ -5,11 +5,13 @@ import 'swiper/css'
 import 'swiper/css/navigation'
 
 const team = [
-  { image: '/images/team-image/team10.jpg', name: 'John Smith', role: 'CEO & Founder' },
-  { image: '/images/team-image/team11.jpg', name: 'Lucy Eva', role: 'Backend Team Leader' },
-  { image: '/images/team-image/team12.jpg', name: 'Steven Smith', role: 'AI Engineer' },
-  { image: '/images/team-image/team13.jpg', name: 'Mark Smith', role: 'Cloud Architect' },
-  { image: '/images/team-image/team14.jpg', name: 'Williams Smith', role: 'Product Manager' },
+  { image: '/images/team-image/team20.png', name: 'Irfan Zulfiqar', role: 'CEO & Founder' },
+  { image: '/images/team-image/team21.png', name: 'Ehsan Ul Haq', role: 'Tech Team Lead' },
+  { image: '/images/team-image/team22.png', name: 'Toaseen Aziz', role: 'SEO Expert' },
+  { image: '/images/team-image/team23.png', name: 'Rehan Zulfiqar', role: 'Marketing Manager' },
+  { image: '/images/team-image/team24.png', name: 'Adnan Zulfiqar', role: 'Sales Manager' },
+  { image: '/images/team-image/team25.png', name: 'Shahzaib Nisar', role: 'Business Development Manager' },
+  { image: '/images/team-image/team26.png', name: 'Anum Zulfiqar', role: 'Business Development Manager' },
 ]
 
 function SocialLinks() {
@@ -50,7 +52,7 @@ export default function TeamSection() {
                 <div className="single-team-box">
                   <div className="image">
                     <img alt={member.name} width="510" height="600" src={member.image} />
-                    <SocialLinks />
+                    {/* <SocialLinks /> */}
                   </div>
                   <div className="content">
                     <h3>{member.name}</h3>

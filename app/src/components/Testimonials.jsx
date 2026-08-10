@@ -37,8 +37,8 @@ export default function Testimonials() {
             <SwiperSlide key={item.name}>
               <div className="single-feedback-item border">
                 <p>&ldquo;{item.text}&rdquo;</p>
-                <div className="client-info">
-                  <img alt={item.name} width="150" height="150" src={item.image} />
+                <div className="client-info" style={{padding: '0px'}}>
+                  {/* <img alt={item.name} width="150" height="150" src={item.image} /> */}
                   <h3>{item.name}</h3>
                   <span>{item.role}</span>
                 </div>
